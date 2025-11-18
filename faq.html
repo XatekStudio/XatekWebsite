@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FAQ — XatekStudio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --black:#0c0c0c;
+      --matte:#111111;
+      --gold:#b08d2f;
+      --text:#e6e6e6;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:Lato, sans-serif;background:var(--matte);color:var(--text);}
+    header{
+      padding:22px 40px;background:var(--black);
+      display:flex;justify-content:space-between;align-items:center;
+      border-bottom:1px solid rgba(176,141,47,0.25);
+      position:sticky;top:0;z-index:50;
+    }
+    nav a{color:var(--gold);margin-left:22px;text-decoration:none;font-weight:600;}
+    .container{max-width:1000px;margin:50px auto;padding:20px;animation:fade .6s;}
+    h1{font-family:"Cormorant Garamond",serif;color:var(--gold);font-size:46px;margin-bottom:25px}
+    .faq-box{margin-bottom:20px;border-left:3px solid var(--gold);padding-left:15px;}
+    .faq-box h3{color:var(--gold);font-family:"Cormorant Garamond";margin-bottom:6px;}
+    footer{text-align:center;margin-top:60px;padding:20px;color:#777;border-top:1px solid rgba(176,141,47,.25);}
+    @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+
+<body>
+  <header>
+    <img src="logo.png" style="height:60px">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <h1>Frequently Asked Questions</h1>
+
+    <div class="faq-box">
+      <h3>How long does it take to make a website?</h3>
+      <p>Most simple websites are delivered in **1–3 days** depending on content.</p>
+    </div>
+
+    <div class="faq-box">
+      <h3>How cheap is the pricing?</h3>
+      <p>I use GitHub Pages to host the website for free, which keeps costs low for you.</p>
+    </div>
+
+    <div class="faq-box">
+      <h3>Can the website appear on Google?</h3>
+      <p>Yes. I can submit your site to Google Search Console so it shows up on Google search.</p>
+    </div>
+
+    <div class="faq-box">
+      <h3>Do you design any kind of website?</h3>
+      <p>Yes — business, personal, portfolio, stores (no payment system), and more.</p>
+    </div>
+
+    <div class="faq-box">
+      <h3>How do I contact you?</h3>
+      <p>You can email or message using the Contact page.</p>
+    </div>
+  </div>
+
+  <footer>
+    © XatekStudio — Built by Aydin Hossain
+  </footer>
+</body>
+</html>

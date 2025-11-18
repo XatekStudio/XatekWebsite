@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Contact — XatekStudio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --black:#0c0c0c;
+      --matte:#111111;
+      --gold:#b08d2f;
+      --text:#e6e6e6;
+    }
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{background:var(--matte);color:var(--text);font-family:Lato,sans-serif;}
+    header{
+      padding:22px 40px;background:var(--black);
+      display:flex;justify-content:space-between;align-items:center;
+      border-bottom:1px solid rgba(176,141,47,0.25);
+      position:sticky;top:0;z-index:50;
+    }
+    nav a{color:var(--gold);margin-left:22px;text-decoration:none;font-weight:600;}
+    .contact-wrap{max-width:800px;margin:50px auto;padding:20px;animation:fade .7s;}
+    h1{font-family:"Cormorant Garamond";font-size:46px;color:var(--gold);margin-bottom:20px;}
+    .info{margin:18px 0;padding:15px 0;border-bottom:1px solid rgba(176,141,47,.3);}
+    .info span{color:var(--gold);font-weight:700;}
+    .btn{
+      margin-top:15px;display:inline-block;background:var(--gold);
+      color:var(--black);padding:12px 20px;border-radius:6px;
+      font-weight:700;text-decoration:none;
+    }
+    footer{text-align:center;margin-top:60px;padding:20px;color:#777;border-top:1px solid rgba(176,141,47,.25);}
+    @keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  </style>
+</head>
+
+<body>
+
+<header>
+  <img src="logo.png" style="height:60px">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<div class="contact-wrap">
+  <h1>Contact</h1>
+
+  <div class="info"><span>Email:</span> xatekstudio@gmail.com</div>
+  <div class="info"><span>WhatsApp:</span> 01750722629</div>
+  <div class="info"><span>Instagram:</span> @XatekStudio</div>
+  <div class="info"><span>Based in:</span> Bangladesh</div>
+
+  <a class="btn" href="https://www.instagram.com/xatekstudio" target="_blank">
+    Message on Instagram
+  </a>
+</div>
+
+<footer>
+  © XatekStudio — Built by Aydin Hossain
+</footer>
+
+</body>
+</html>
